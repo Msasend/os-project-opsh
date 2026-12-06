@@ -1,0 +1,3 @@
+# Copier vers ~/.opshrc : exécuté à chaque démarrage d'opsh
+NAME=etudiant
+say "Bienvenue $NAME dans opsh"
